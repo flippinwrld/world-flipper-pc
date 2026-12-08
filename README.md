@@ -8,7 +8,7 @@
 
 ## 導入手順
 
-1. [Releases](https://github.com/zenon0nakai1-source/world-flipper-pc/releases/latest) から `WorldFlipper-<バージョン>-win-x64.zip` をダウンロードします
+1. [Releases](https://github.com/flippinwrld/world-flipper-pc/releases/latest) から `WorldFlipper-<バージョン>-win-x64.zip` をダウンロードします
 2. ダウンロードした ZIP を右クリックして「すべて展開」を選び、展開が終わるまで待ちます。日本語や空白を含むフォルダでも動作します。OneDrive などの同期フォルダは、合計で約 20 GB になるので避けてください
 3. 展開したフォルダの `WorldFlipper.exe` を開きます。ZIP の中から直接は開けません
 4. 招待用 URL を貼り付けて「はじめる」を押します。ゲーム本体と素材のダウンロードが始まり、約 10 GB を取得します。途中でウィンドウを閉じても、次に開いたときに続きから再開します
