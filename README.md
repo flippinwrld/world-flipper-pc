@@ -10,7 +10,7 @@
 
 [**Windows版 1.0.0 をダウンロード**](https://github.com/flippinwrld/world-flipper-pc/releases/download/v1.0.0/WorldFlipper-1.0.0-win-x64.zip)　・　[リリース一覧](https://github.com/flippinwrld/world-flipper-pc/releases)
 
-## 初めて遊ぶ方へ
+## 初めて遊ぶ方へ（導入手順）
 
 Windows 10 / 11 の64ビット版、25 GB以上の空き容量、インターネット接続が必要です。初回のダウンロードは約10 GBです。GitHubアカウントは不要です。
 
