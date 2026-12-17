@@ -8,15 +8,15 @@
 - **パーティを育てる**　キャラと装備を組み合わせて、コンボやスキルを活かせる編成を探せます。
 - **友達とボスに挑む**　最大3人の協力バトルに参加できます。ホーム画面のベルが鳴ったら、救援に向かうチャンスです。
 
-[**Windows版 1.0.3 をダウンロード**](https://github.com/flippinwrld/world-flipper-pc/releases/download/v1.0.3/WorldFlipper-1.0.3-win-x64.zip)　・　[リリース一覧](https://github.com/flippinwrld/world-flipper-pc/releases)
+[**Windows版 1.0.4 をダウンロード**](https://github.com/flippinwrld/world-flipper-pc/releases/download/v1.0.4/WorldFlipper-1.0.4-win-x64.zip)　・　[リリース一覧](https://github.com/flippinwrld/world-flipper-pc/releases)
 
 ## 初めて遊ぶ方へ（導入手順）
 
 Windows 10 / 11 の64ビット版、25 GB以上の空き容量、インターネット接続が必要です。初回のダウンロードは約10 GBです。GitHubアカウントは不要です。
 
-1. **WorldFlipper-1.0.3-win-x64.zip** をダウンロードします。
+1. **WorldFlipper-1.0.4-win-x64.zip** をダウンロードします。
 2. ZIPを右クリックして「すべて展開」を選びます。保存先はOneDriveなどの同期フォルダを避けてください。
-3. 展開先の **WorldFlipper-1.0.3** フォルダで **WorldFlipper.exe** を開きます。
+3. 展開先の **WorldFlipper-1.0.4** フォルダで **WorldFlipper.exe** を開きます。
 4. 受付中に表示名を入力し、「申請・確認」を押します。申請番号が出た場合は管理者に伝え、承認後にもう一度「申請・確認」を押してください。自動承認の場合はそのまま次に進めます。
 5. 案内に従ってダウンロードします。「プレイの準備が完了しました」と表示されたら **プレイ** を押して冒険を始めましょう。
 
