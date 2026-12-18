@@ -8,15 +8,15 @@
 - **パーティを育てる**　キャラと装備を組み合わせて、コンボやスキルを活かせる編成を探せます。
 - **友達とボスに挑む**　最大3人の協力バトルに参加できます。ホーム画面のベルが鳴ったら、救援に向かうチャンスです。
 
-[**Windows版 1.0.5 をダウンロード**](https://github.com/flippinwrld/world-flipper-pc/releases/download/v1.0.5/WorldFlipper-1.0.5-win-x64.zip)　・　[リリース一覧](https://github.com/flippinwrld/world-flipper-pc/releases)
+[**Windows版 1.0.6 をダウンロード**](https://github.com/flippinwrld/world-flipper-pc/releases/download/v1.0.6/WorldFlipper-1.0.6-win-x64.zip)　・　[リリース一覧](https://github.com/flippinwrld/world-flipper-pc/releases)
 
 ## 初めて遊ぶ方へ（導入手順）
 
 Windows 10 / 11 の64ビット版、25 GB以上の空き容量、インターネット接続が必要です。初回のダウンロードは約10 GBです。GitHubアカウントは不要です。
 
-1. **WorldFlipper-1.0.5-win-x64.zip** をダウンロードします。
+1. **WorldFlipper-1.0.6-win-x64.zip** をダウンロードします。
 2. ZIPを右クリックして「すべて展開」を選びます。保存先はOneDriveなどの同期フォルダを避けてください。
-3. 展開先の **WorldFlipper-1.0.5** フォルダで **WorldFlipper.exe** を開きます。
+3. 展開先の **WorldFlipper-1.0.6** フォルダで **WorldFlipper.exe** を開きます。
 4. 受付中に表示名を入力し、「申請・確認」を押します。申請番号が出た場合は管理者に伝え、承認後にもう一度「申請・確認」を押してください。自動承認の場合はそのまま次に進めます。
 5. 案内に従ってダウンロードします。「プレイの準備が完了しました」と表示されたら **プレイ** を押して冒険を始めましょう。
 
@@ -26,7 +26,17 @@ Windows 10 / 11 の64ビット版、25 GB以上の空き容量、インターネ
 
 ## すでに遊んでいる方へ
 
-いつものランチャーを開くと自動更新されます。新しいZIPを展開し直す必要はありません。セーブを引き継ぐため、今のフォルダはそのまま残してください。
+通常は、いつものランチャーを開くと自動更新されます。
+
+### 証明書エラーなどで自動更新できない場合
+
+初回ダウンロードの途中で止まった方も、今のフォルダを使って更新できます。
+
+1. ゲームとランチャーを閉じて、[1.0.6 の ZIP をダウンロード](https://github.com/flippinwrld/world-flipper-pc/releases/download/v1.0.6/WorldFlipper-1.0.6-win-x64.zip)し、別の場所に「すべて展開」します。
+2. 展開した `WorldFlipper-1.0.6` の中の **`WorldFlipper.exe` と `app` フォルダ**を、今までの `WorldFlipper.exe` があるフォルダにコピーします。既存の `app` に統合し、同名のファイルは上書きします。
+3. **今まで使っていたフォルダ**の `WorldFlipper.exe` を開きます。セーブと端末登録が入った `data` フォルダはそのまま残してください。
+
+証明書エラーが続く場合は、エラー画面の「ログのフォルダを開く」を押してください。管理者に相談するときは、`launcher.log` のうちエラーが出た時刻の `tls` を含む行だけをお知らせください。
 
 ## 不具合を見つけたら
 
